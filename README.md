@@ -149,11 +149,14 @@ Currently, I'm expanding my expertise into **Node.js**, **Next.js**, **Generativ
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=amanjain31&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=amanjain31&theme=tokyonight" height="180"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amanjain31&layout=compact&theme=tokyonight&hide_border=true"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=amanjain31&theme=tokyonight" height="180"/>
 
 </div>
+
+---
+
 
 ---
 
