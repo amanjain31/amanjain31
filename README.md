@@ -1,7 +1,6 @@
 <div align="center">
 
 # Hi 👋, I'm Aman Jain
-
 ### Software Engineer | Cloud & DevOps | React Developer
 
 Building scalable cloud infrastructure, automating deployments, and crafting modern web applications.
@@ -11,13 +10,10 @@ Building scalable cloud infrastructure, automating deployments, and crafting mod
 </p>
 
 <p>
-
 <a href="https://github.com/amanjain31">
 <img src="https://img.shields.io/github/followers/amanjain31?style=for-the-badge&logo=github"/>
 </a>
-
 <img src="https://komarev.com/ghpvc/?username=amanjain31&style=for-the-badge"/>
-
 </p>
 
 </div>
@@ -43,7 +39,6 @@ Currently, I'm expanding my expertise into **Node.js**, **Next.js**, **Generativ
 </p>
 
 **Services**
-
 - EC2
 - S3
 - IAM
@@ -61,7 +56,6 @@ Currently, I'm expanding my expertise into **Node.js**, **Next.js**, **Generativ
 </p>
 
 **Tools**
-
 - Docker
 - Kubernetes
 - Terraform
@@ -148,24 +142,16 @@ Currently, I'm expanding my expertise into **Node.js**, **Next.js**, **Generativ
 # 📊 GitHub Analytics
 
 <div align="center">
-
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=amanjain31&theme=tokyonight" height="180"/>
-
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=amanjain31&theme=tokyonight" height="180"/>
-
 </div>
-
----
-
 
 ---
 
 # 🔥 GitHub Streak
 
 <div align="center">
-
 <img src="https://streak-stats.demolab.com?user=amanjain31&theme=tokyonight&hide_border=true"/>
-
 </div>
 
 ---
@@ -173,9 +159,7 @@ Currently, I'm expanding my expertise into **Node.js**, **Next.js**, **Generativ
 # 📈 Contribution Graph
 
 <div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=amanjain31&theme=tokyo-night&hide_border=true"/>
-
+<img src="https://fabianocouto-activity-graph.vercel.app/graph/?username=amanjain31&theme=react-dark&hide_border=true&area=true"/>
 </div>
 
 ---
